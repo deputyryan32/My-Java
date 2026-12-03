@@ -4,14 +4,14 @@ public class javaCalulatorJOptionPane
 {
 	public static void main(String[] args)
 	{
-        String secNumString, firstNumString;
-        int secNum, firstNum;
+        String secondNumberString, firstNumberString;
+        int secondNumber, firstNumber;
         System.out.println("Addition Calculator! \n");
-        firstNumString = JOptionPane.showInputDialog(null, "Enter First Number", "Addition Calculator", JOptionPane.INFORMATION_MESSAGE);
-        secNumString = JOptionPane.showInputDialog(null, "Enter Sec Number", "Addition Calculator", JOptionPane.INFORMATION_MESSAGE);
-        firstNum = Integer.parseInt(firstNumString);
-        secNum = Integer.parseInt(secNumString);
-        int finalNum = firstNum + secNum;
-        JOptionPane.showMessageDialog(null, "Your answer to " + firstNum + " + " + secNum + " Equals " + finalNum);  
+        firstNumberString = JOptionPane.showInputDialog(null, "Enter First Number", "Addition Calculator", JOptionPane.INFORMATION_MESSAGE);
+        secondNumberString = JOptionPane.showInputDialog(null, "Enter Second Number", "Addition Calculator", JOptionPane.INFORMATION_MESSAGE);
+        firstNumber = Integer.parseInt(firstNumberString);
+        secondNumber = Integer.parseInt(secondNumberString);
+        int finalNum = firstNumber + secondNumber;
+        JOptionPane.showMessageDialog(null, "Your answer to " + firstNumber + " + " + secondNumber + " Equals " + finalNum);  
 	}
 }

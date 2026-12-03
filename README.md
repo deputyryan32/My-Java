@@ -1,1 +1,1 @@
-These are some Java scripts I am writing in my Computer Tech class. Not sure on why we are learning Java but I find it fun. Let me know at deputyryan32@gmail.com if my code has any issues. Thanks!
+These are some Java scripts I am writing in my Computer Tech class. Not sure on why we are learning Java but I find it fun. Let me know at deputyryan32@gmail.com or make a GitHub Issue if my code has any issues. Thanks!
