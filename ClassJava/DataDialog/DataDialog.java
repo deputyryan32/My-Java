@@ -7,3 +7,5 @@ public class DataDialog
 		System.out.println(wholeNumber);
 	}
 }
+
+// I never finised tis one.

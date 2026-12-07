@@ -4,11 +4,16 @@ public class IntegerDemoInteractive
 {
 	public static void main(String[] args)
 	{
+		// Vars
 		int anInt;
 		byte aByte;
 		short aShort;
 		long aLong;
+
+		// Scanner
 		Scanner input = new Scanner(System.in);
+
+		// Inputs
 		System.out.println("Please enter a integer >>");
 		anInt = input.nextInt();
 		System.out.println("Please enter a byte integer >>");
@@ -17,6 +22,8 @@ public class IntegerDemoInteractive
 		aShort = input.nextShort();
 		System.out.println("Please enter a long integer >>");
 		aLong = input.nextLong();
+
+		// Scanner
 		System.out.println("Your integer is " + anInt);
 		System.out.println("Your byte integer is " + aByte);
 		System.out.println("Your short integer is " + aShort);
