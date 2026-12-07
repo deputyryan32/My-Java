@@ -14,7 +14,7 @@ public class QuartsToGallonsInteractive
         // Input
         System.out.println("Please enter how many Quarts you need >>");
         quartsNeeded = input.nextInt();
-
+        
         // Math
         int extraQuartsNeeded = quartsNeeded % QUARTS_IN_GALLON;
         gallonsNeeded = quartsNeeded / QUARTS_IN_GALLON;
