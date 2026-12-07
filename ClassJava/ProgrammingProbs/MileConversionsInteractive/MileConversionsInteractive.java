@@ -6,21 +6,21 @@ public class MileConversionsInteractive {
         // Scanner
         Scanner input = new Scanner(System.in);
 
-        // Vars
-        final int miles;
-        int inchesInMile = 63360;
-        int feetInMile = 5280;
-        int yardsInMile = 1760;
-        int finalYards, finalFeet, finalInches;
+        // Vars 
+        final double miles;
+        final double INCHES_PER_MILE = 63360;
+        final double FEET_PER_MILE = 5280;
+        final double YARDS_PER_MILE = 1760;
+        double finalYards, finalFeet, finalInches;
 
         // Input
         System.out.println("Please enter how many Miles to calculate >>");
         miles = input.nextInt();
 
         // Math
-        finalInches = miles * inchesInMile;
-        finalFeet = miles * feetInMile;
-        finalYards = miles * yardsInMile;
+        finalInches = miles * INCHES_PER_MILE;
+        finalFeet = miles * FEET_PER_MILE;
+        finalYards = miles * YARDS_PER_MILE;
 
         // Print
         System.out.println("Out of " + miles + " Miles, there are:");
