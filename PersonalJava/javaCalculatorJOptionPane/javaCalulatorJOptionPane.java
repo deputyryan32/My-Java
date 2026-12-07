@@ -14,4 +14,4 @@ public class javaCalulatorJOptionPane
         int finalNum = firstNumber + secondNumber;
         JOptionPane.showMessageDialog(null, "Your answer to " + firstNumber + " + " + secondNumber + " Equals " + finalNum);  
 	}
-}
+} 
