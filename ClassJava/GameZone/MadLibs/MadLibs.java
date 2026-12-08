@@ -8,23 +8,27 @@ public class MadLibs {
         Scanner input = new Scanner(System.in);
 
         // Vars
-        String firstNoun, secNoun, firstAdjective, pastTenseVerb;
+        String name, object, objectHas, adjective, verb;
 
         // Input
-        System.out.println("Please enter 1 Noun >>");
-        firstNoun = input.nextLine();
+        System.out.println("Please enter a Name. >>");
+        name = input.nextLine();
 
-        System.out.println("Please enter another Noun >>");
-        secNoun = input.nextLine();
+        System.out.println("Please enter a Object. >>");
+        object = input.nextLine();
 
-        System.out.println("Please enter 1 Adjective >>");
-        firstAdjective = input.nextLine();
+        System.out.println("Please enter somthing the object in question has. >>");
+        objectHas = input.nextLine();
 
-        System.out.println("Please enter 1 Past Tense Verb >>");
-        pastTenseVerb = input.nextLine();
+        System.out.println("Please enter a adjective. >>");
+        adjective = input.nextLine();
+
+        System.out.println("Please enter a verb. >>");
+        verb = input.nextLine();
 
         System.out.println("Printing >>");
-        System.out.println("Chosen Words: " + firstNoun + " " + secNoun + " " + firstAdjective + " " + pastTenseVerb);
-        System.out.println(firstNoun + " " + secNoun + " " + firstAdjective + " " + pastTenseVerb);
+        System.out.println(name + " has a little " + object + ".");
+        System.out.println("Its " + objectHas + " was " + adjective + " as snow");
+        System.out.println("And everywhere that " + name + " " + verb + ",\n" + "the " + object + " was sure to go.");
     }    
 }
