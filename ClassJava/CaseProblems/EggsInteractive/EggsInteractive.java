@@ -9,8 +9,8 @@ public class EggsInteractive {
         // Vars 
         final double DOZEN_EGG_PRICE = 3.25;
         final double INDIV_PRICE_PER_EGG = 0.45;
-        final int orderedEggs;
-        int orderedDozen;
+        int orderedEggs;
+        final int orderedDozen;
         final int orderedLooseEggs;
         final int EGGS_IN_DOZEN = 12;
         double finalPriceDozen, finalPriceLoose, finalPriceAll;
@@ -19,7 +19,7 @@ public class EggsInteractive {
         System.out.println("Please enter how many Eggs you want to calculate. >>");
         orderedEggs = input.nextInt();
 
-        orderedDozen = orderedEggs / orderedDozen;
+        orderedDozen = orderedEggs / EGGS_IN_DOZEN;
         orderedLooseEggs = orderedEggs % EGGS_IN_DOZEN;
 
         // Math
