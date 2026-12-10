@@ -1,15 +1,13 @@
-// A Java Comment with ("//") :)
-/*
-A Java Box Comment with ("/*") :)
-*/
+A Java Comment with ("//")
+A Java Box Comment with ("/* NOTES */")
 
 How to use comments
-// is a NORMAL line comment used like
+This is a NORMAL Java Line Comment
 ```java
 System.out.println("Saying Something"); // COMMENT
 ```
 
-And  /* */ is a multi line comment like 
+This is a Java Box Comment
 ```java
 System.out.println("Saying Something"); 
 /*

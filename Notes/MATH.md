@@ -4,4 +4,9 @@ Math symbols:
 > greater than
 == equal to
 = assigning something
++ Add
+- Subtract
+* Multiply
+/ Divide
+% Remainder
 ```
