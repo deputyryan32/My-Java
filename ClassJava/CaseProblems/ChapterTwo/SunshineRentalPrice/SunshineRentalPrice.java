@@ -9,7 +9,8 @@ public class SunshineRentalPrice {
 		// Vars
         final double RENTAL_PRICE_PER_HOUR = 40.00;
 		final double RENTAL_PRICE_PER_ADDITIONAL_MIN = 1.0;
-		int hours, minutes;
+		int minutes, hours, additionalMinutes;
+		double cost;
 
 		// Advertisement
 		System.out.println("sssssssssssssssssssssssssssssssssssssssssss");
@@ -17,22 +18,18 @@ public class SunshineRentalPrice {
         System.out.println("sssssssssssssssssssssssssssssssssssssssssss"); 
 
 		// Input
-		System.out.println("Enter number of hours you would like to rent for. >>");
-		hours = input.nextInt();
-
-		System.out.println("Enter number of additional minutes you stayed for. >>");
+		System.out.println("How many minutes did you rent the equipment for? >>");
 		minutes = input.nextInt();
 
 		// Math
-		double hoursPrice = hours * RENTAL_PRICE_PER_HOUR;
-		double minutesPrice = minutes * RENTAL_PRICE_PER_ADDITIONAL_MIN;
-		double overallPrice = hoursPrice + minutesPrice;
+		hours = minutes / 60;
+		additionalMinutes = minutes % 60;
+		cost = hours * RENTAL_PRICE_PER_HOUR + additionalMinutes * RENTAL_PRICE_PER_ADDITIONAL_MIN;
 
 		// Printing
 		System.out.println("The price per hour of rent is $" + RENTAL_PRICE_PER_HOUR);
 		System.out.println("The price per additional minutes stayed is $" + RENTAL_PRICE_PER_ADDITIONAL_MIN);
-		System.out.println("You stayed for " + hours + " hours and have to pay $" + hoursPrice);
-		System.out.println("But you also stayed for " + minutes + " additional minutes and have to pay $" + minutesPrice);
-		System.out.println("So your overall price for your trip is $" + overallPrice);
+		System.out.println("You rented the equipmet for " + hours + " hours and " + additionalMinutes + " minutes.");
+		System.out.println("You rental cost is " + cost);
 	}
 }
