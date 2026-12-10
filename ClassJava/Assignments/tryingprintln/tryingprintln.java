@@ -2,6 +2,7 @@ public class tryingprintln
 {
 	public static void main(String[] args)
 	{
+		// Print
 		System.out.println("New and Improved");
 		System.out.println("Java Application");
 		System.out.println("");
@@ -16,7 +17,3 @@ public class tryingprintln
 		System.out.println("");
 	}
 }
-// A Java Comment with ("//") :)
-/*
-A Java Box Comment with ("/*") :)
-*/

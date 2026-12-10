@@ -17,11 +17,3 @@ public class IntegerDemo
 		System.out.println("The another int is " + anotherInt);
 	}
 }
-
-/*
-< less than
-> greater than
-== equal to
-= assigning something
-<= less than or equal to
-*/
