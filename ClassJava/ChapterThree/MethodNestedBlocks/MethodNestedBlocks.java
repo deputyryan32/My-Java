@@ -1,4 +1,4 @@
-public class methodWithNestedBlocks {
+public class MethodNestedBlocks {
     public static void main(String[] args) {
         methodWithNestedBlocks();
     }
