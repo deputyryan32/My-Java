@@ -1,5 +1,3 @@
-package ClassJava.ChapterThree.MethodWithInvalidStatements;
-
 public class MethodWithInvalidStatements {
     public static void main(String[] args) {
         
