@@ -1,4 +1,6 @@
-public class CompanyInfo {
+package classjava.chapterthree.companyinfo;
+
+public class companyinfo {
     public static void main(String[] args) {
         System.out.println("Smart Electronics");
         displayHours();

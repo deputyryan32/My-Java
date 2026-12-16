@@ -1,6 +1,7 @@
+package classjava.chapterthree.paradiseinfotwo;
 import java.util.Scanner;
 
-public class ParadiseInfoTwo {
+public class paradiseinfotwo {
     public static void main(String[] args) {
         double price, discount, savings;
         Scanner keyboard = new Scanner(System.in);

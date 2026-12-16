@@ -1,4 +1,6 @@
-public class MethodNestedBlocks {
+package classjava.chapterthree.methodnestedblocks; 
+
+public class methodnestedblocks {
     public static void main(String[] args) {
         methodWithNestedBlocks();
     }

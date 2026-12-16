@@ -1,4 +1,6 @@
-public class MaskingVariable {
+package classjava.chapterthree.maskingvariable; 
+
+public class maskingvariable {
     public static void main(String[] args) {
         int aNumber = 10;
         System.out.println("In main(), aNumber is " + aNumber);

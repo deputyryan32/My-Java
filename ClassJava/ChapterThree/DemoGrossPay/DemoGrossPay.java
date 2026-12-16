@@ -1,4 +1,6 @@
-public class DemoGrossPay {
+package classjava.chapterthree.demogrosspay; 
+
+public class demogrosspay {
     public static void main(String[] args) {
         double hours = 25;
         double yourHoursWorked = 37.5;

@@ -1,4 +1,6 @@
-public class DemoBlock {
+package classjava.chapterthree.demoblock;
+
+public class demoblock {
     public static void main(String[] args)
     {
         System.out.println("Demonstrating block scope");
