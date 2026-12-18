@@ -18,12 +18,17 @@ public class bookstorecredit {
 
         System.out.println("Please enter " + name + "'s Grade Point Avg. >>");
         gradePointAvg = input.nextDouble();
+
+        // Call method
         calculateGrade(gradePointAvg, name);
     }
     public static void calculateGrade(double gradePointAvg, String name) {
-        // Vars and Calculate
+        // Vars
         double bookCredit;
+
+        // Calculate
         bookCredit = gradePointAvg * 10;
+
         // Print result
         System.out.println(name + "has a Grade Point Avg of " + gradePointAvg + ". They have a Book Store Credit of: " + bookCredit);
     }
