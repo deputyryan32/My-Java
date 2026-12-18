@@ -9,7 +9,7 @@ public class bookstorecredit {
         Scanner input = new Scanner(System.in);
 
         // Vars
-        double gradePointAvg, bookCredit;
+        double gradePointAvg;
         String name;
 
         // Input
@@ -18,16 +18,13 @@ public class bookstorecredit {
 
         System.out.println("Please enter " + name + "'s Grade Point Avg. >>");
         gradePointAvg = input.nextDouble();
-        calculateGrade();
+        calculateGrade(gradePointAvg, name);
     }
-    public static void calculateGrade(double gradePointAvg, double bookCredit) {
+    public static void calculateGrade(double gradePointAvg, String name) {
         // Vars and Calculate
-        double firstPercentage, secondPercentage;
-        firstPercentage = numOneFirst / numTwoFirst * 100;
-        secondPercentage = numTwoSec / numOneSec * 100;
-
+        double bookCredit;
+        bookCredit = gradePointAvg * 10;
         // Print result
-        System.out.println(numOneFirst + " is " + firstPercentage + "% of " + numTwoFirst);
-        System.out.println(numTwoSec + " is " + secondPercentage + "% of " + numOneSec);
+        System.out.println(name + "has a Grade Point Avg of " + gradePointAvg + ". They have a Book Store Credit of: " + bookCredit);
     }
 }
